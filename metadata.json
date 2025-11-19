@@ -1,0 +1,5 @@
+{
+  "name": "Under Development Finance Manager",
+  "description": "A comprehensive online finance management application to ensure financial transparency and prevent fraudulent activities by centralizing data and implementing a strict approval workflow. General users input data for their assigned section, while an Admin oversees, controls, and verifies all transactions.",
+  "requestFramePermissions": []
+}
